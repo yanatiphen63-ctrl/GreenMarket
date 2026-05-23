@@ -1,0 +1,57 @@
+{
+  "id": "/",
+  "name": "Veloce - Modern E-Commerce",
+  "short_name": "Veloce",
+  "start_url": "/",
+  "display": "standalone",
+  "description": "A modern, fast e-commerce platform for shopping high-quality products",
+  "lang": "en-US",
+  "dir": "auto",
+  "theme_color": "#ffffff",
+  "background_color": "#f8f9fb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "description": "Veloce e-commerce shop interface"
+    },
+    {
+      "src": "/screenshot.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "description": "Veloce shop products and cart management",
+      "form_factor": "narrow"
+    }
+  ],
+  "categories": ["shopping", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Shop",
+      "url": "/",
+      "description": "Browse products in Veloce shop",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
